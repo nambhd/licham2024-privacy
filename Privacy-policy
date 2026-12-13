@@ -6,12 +6,18 @@ This privacy policy applies to the Lịch Âm app (package `com.bhdgroup.lich_va
 
 The lunar calendar, can chi, good and bad hours, solar terms, travel directions, the compass and the prayer texts are computed or stored on your device and work without an internet connection. The Application does not ask for an account, your location, your contacts, your photos or any other personal information.
 
+**Your calendar book.** Events you add (names, dates, notes and reminder settings) are stored only on your device. Reminders are scheduled on your device and home-screen widgets read from it. The Service Provider never receives this data. If you turn on Android backup, Android may include it in your own Google backup; the Service Provider does not receive it.
+
+The Application asks for permission to show notifications, only to show the reminders you set up. You can turn notifications off at any time in Android settings.
+
+When you share an image of your calendar book or export it to a file, it goes only where you choose through Android's share sheet; the Service Provider does not receive it.
+
 **Information collected**
 
 When you use the Application, the following is collected automatically:
 
 *   **Crash reports and diagnostics** (Firebase Crashlytics): the state of the Application when it crashes, device model, operating system version and app version. Used only to find and fix bugs.
-*   **Anonymous usage statistics** (Google Analytics for Firebase): app opens, which screens are viewed, and whether day details were shown from the device or downloaded. The dates you look up are not sent. Used only to understand how the Application is used and to improve it.
+*   **Anonymous usage statistics** (Google Analytics for Firebase): app opens, which screens are viewed, and which features are used, for example adding or deleting an event, turning a holiday reminder on or off, allowing notifications, adding a widget, sharing an image or exporting a file. The names, notes and dates of your events and the dates you look up are not sent. Used only to understand how the Application is used and to improve it.
 *   **App instance identifiers** (Firebase installation ID and the Analytics app instance ID): random identifiers created by Firebase for this installation of the Application. They are not linked to your name, email or phone number, and are reset when you uninstall the Application.
 *   **App integrity token** (Firebase App Check with Google Play Integrity): a short-lived token proving that requests to the Service Provider's calendar server come from a genuine copy of the Application. It does not identify you.
 *   **Calendar server requests**: to show detailed day information (stars, taboos, conflicting ages and similar), the Application requests the day from the Service Provider's server at lich-am-api.chanich.com. The server receives the requested date and your IP address. The IP address is used only to limit abuse (rate limiting) and appears only in server logs that are rotated automatically (old entries are overwritten); it is not stored anywhere else.
@@ -47,7 +53,7 @@ All network traffic uses HTTPS.
 
 **Changes**
 
-This policy may be updated. Changes are published on this page. This privacy policy is effective as of 2026-12-12.
+This policy may be updated. Changes are published on this page. This privacy policy is effective as of 2026-12-13.
 
 **Contact**
 
