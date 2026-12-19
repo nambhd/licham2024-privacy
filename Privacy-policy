@@ -1,6 +1,6 @@
 **Privacy Policy**
 
-This privacy policy applies to the Lịch Âm app (package `com.bhdgroup.lich_van_nien`, hereby referred to as "Application") for Android, created by Nam Le (hereby referred to as "Service Provider"). The Application is free and contains no advertising. It is provided "AS IS".
+This privacy policy applies to the Lịch Âm app (package `com.bhdgroup.lich_van_nien`, hereby referred to as "Application") for Android, created by Nam Le (hereby referred to as "Service Provider"). The Application is free and shows ads (see "Advertising" below). It is provided "AS IS".
 
 **What the Application does on your device**
 
@@ -17,13 +17,19 @@ When you share an image of your calendar book or export it to a file, it goes on
 When you use the Application, the following is collected automatically:
 
 *   **Crash reports and diagnostics** (Firebase Crashlytics): the state of the Application when it crashes, device model, operating system version and app version. Used only to find and fix bugs.
-*   **Anonymous usage statistics** (Google Analytics for Firebase): app opens, which screens are viewed, and which features are used, for example adding or deleting an event, turning a holiday reminder on or off, allowing notifications, adding a widget, sharing an image or exporting a file. The names, notes and dates of your events and the dates you look up are not sent. Used only to understand how the Application is used and to improve it.
+*   **Anonymous usage statistics** (Google Analytics for Firebase): app opens, which screens are viewed, and which features are used, for example adding or deleting an event, turning a holiday reminder on or off, allowing notifications, adding a widget, sharing an image or exporting a file. It also records ad-related events such as whether ad consent was given, an interstitial ad was shown, or ads were turned off for a while after watching a video. The names, notes and dates of your events and the dates you look up are not sent. Used only to understand how the Application is used and to improve it.
 *   **App instance identifiers** (Firebase installation ID and the Analytics app instance ID): random identifiers created by Firebase for this installation of the Application. They are not linked to your name, email or phone number, and are reset when you uninstall the Application.
 *   **App integrity token** (Firebase App Check with Google Play Integrity): a short-lived token proving that requests to the Service Provider's calendar server come from a genuine copy of the Application. It does not identify you.
 *   **Birth year (optional)**: in Good days (Xem ngày tốt) and Age check (Xem tuổi) you may enter a birth year (yours, or the bride's and groom's) to rule out days and years that conflict with that age. The birth year is saved only on your device and is sent, together with the chosen activity and date range, to the Service Provider's calendar server at lich-am-api.chanich.com to compute the result. The server does not link it to you or to your installation and does not store it; like other requests, it appears only in server logs that are rotated automatically. It is never sent to analytics. You can leave it empty and still use these features.
 *   **Calendar server requests**: to show detailed day information (stars, taboos, conflicting ages and similar), the Application requests the day from the Service Provider's server at lich-am-api.chanich.com. The server receives the requested date and your IP address. The IP address is used only to limit abuse (rate limiting) and appears only in server logs that are rotated automatically (old entries are overwritten); it is not stored anywhere else.
 
-The Application does not collect your location. It does not sell or share your information with third parties for advertising.
+The Application itself does not collect your precise location. Apart from Google AdMob as described under "Advertising", it does not sell or share your information with third parties.
+
+**Advertising**
+
+The app shows ads through Google AdMob. AdMob may use the advertising ID, IP address and device information to show and measure ads. Personalized ads are used only with your consent where consent is required by law. See how Google uses data: https://policies.google.com/technologies/ads
+
+Where required in your region, you can change your consent choice at any time in Settings → Privacy options (Tùy chọn quyền riêng tư). Everywhere, you can reset or delete the advertising ID, or opt out of ad personalization, in Android settings (usually under Settings → Google → Ads).
 
 **Third-party services**
 
@@ -33,16 +39,17 @@ The Application uses the following Google services, which process data under the
 *   [Google Analytics for Firebase](https://firebase.google.com/support/privacy)
 *   [Firebase Crashlytics](https://firebase.google.com/support/privacy)
 *   [Firebase App Check / Play Integrity](https://firebase.google.com/support/privacy)
+*   [Google AdMob and the User Messaging Platform (consent)](https://policies.google.com/technologies/ads)
 
 The Service Provider may disclose information only as required by law, or when they believe in good faith that disclosure is necessary to protect their rights, your safety or the safety of others, or to investigate fraud.
 
 **Opt-out rights**
 
-You can stop all collection of information by uninstalling the Application.
+You can stop all collection of information by uninstalling the Application. For ads, you can also use the choices described under "Advertising".
 
 **Data retention and deletion**
 
-Crash reports and analytics are kept by Google according to the Firebase retention settings (at most 14 months for analytics, 90 days for crash reports). To ask for deletion of data related to your installation, email lequocnam2010@gmail.com.
+Crash reports and analytics are kept by Google according to the Firebase retention settings (at most 14 months for analytics, 90 days for crash reports). Data used by Google AdMob is kept by Google under its own policies. To ask for deletion of data related to your installation, email lequocnam2010@gmail.com.
 
 **Children**
 
@@ -54,7 +61,7 @@ All network traffic uses HTTPS.
 
 **Changes**
 
-This policy may be updated. Changes are published on this page. This privacy policy is effective as of 2026-12-20.
+This policy may be updated. Changes are published on this page. This privacy policy is effective as of 2026-12-19.
 
 **Contact**
 
